@@ -1,0 +1,7 @@
+body { color: white; background: black; margin: 0px; font-family: "Pirata One", system-ui; }
+ header{ border-bottom: solid 2px rgb(0, 0, 150) } header{ padding: 20px } 
+ header{ font-size:40px; color: rgb(0, 0, 255) } 
+ section{ background: rgb(161, 74, 196) }
+  section{ padding-bottom: 80px; padding-top: 80px; display: flex; justify-content: center; }
+ .chamada-texto{ margin-right: 5%; } h1{ font-size: 40px; }
+  p{ font-size: 30px; } img{ height: 200px; }
